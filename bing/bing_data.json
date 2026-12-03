@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-02",
-  "title": "Home of the emperors",
-  "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)",
+  "date": "2026-12-03",
+  "title": "Rooted in history",
+  "copyright": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)",
   "image_url": "bing/bing.jpg",
   "original_url": "https://www.bing.com$(echo "$JSON_RESPONSE" | jq -r .images[0].url)",
   "resolution": "1920x1080",
