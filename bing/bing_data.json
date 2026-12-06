@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
-  "title": "Life along the water's edge",
-  "copyright": "Bowman's Beach Mangrove Canal, Sanibel Island, Florida (© Diana Robinson Photography/Getty Images)",
+  "date": "2026-12-06",
+  "title": "Storybook panorama",
+  "copyright": "Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)",
   "image_url": "bing/bing.jpg",
   "original_url": "https://www.bing.com$(echo "$JSON_RESPONSE" | jq -r .images[0].url)",
   "resolution": "1920x1080",
