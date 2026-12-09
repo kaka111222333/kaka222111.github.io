@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-08",
-  "title": "Dance of the Northern Lights",
-  "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)",
+  "date": "2026-12-09",
+  "title": "The golden glow of history",
+  "copyright": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)",
   "image_url": "bing/bing.jpg",
   "original_url": "https://www.bing.com$(echo "$JSON_RESPONSE" | jq -r .images[0].url)",
   "resolution": "1920x1080",
